@@ -2,7 +2,7 @@
 
 Rede de servidores Minecraft independente, em desenvolvimento, com foco em minigames competitivos e arquitetura modular.
 
-**Repositório:** [mowssin/FlameMC](https://github.com/mowssin/FlameMC) · **Autor dos plugins:** nyko
+**Repositório:** [mowssin/FlameMC](https://github.com/mowssin/FlameMC) · **Autor dos plugins:** mowssi
 
 ## Arquitetura
 
