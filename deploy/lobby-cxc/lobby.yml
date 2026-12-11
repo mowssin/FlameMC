@@ -1,0 +1,39 @@
+
+scoreboard:
+  title: '&6&lFLAME'
+  players: ALL
+  website: '&eflamemc.com.br'
+profile-timezone: America/Sao_Paulo
+protect-lobby: true
+join:
+  title: '&6&lFLAME'
+  subtitle: '&eSeja bem-vindo(a)!'
+homes:
+  main:
+    world: ''
+  hardcore-games:
+    world: ''
+  duels:
+    world: ''
+  pvp:
+    world: ''
+  academy:
+    world: ''
+  clan-x-clan:
+    world: ''
+tab:
+  header: "\n&6&lFLAME\n"
+  footer:
+  - '&6Loja: &floja.flamemc.com.br'
+  - '&6Discord: &fdiscord.gg/flamemc'
+  selected-tags: {}
+announcements:
+  enabled: true
+  interval-seconds: 120
+  messages:
+  - "Fique por dentro das &aatualiza\xE7\xF5es&e! Acesse &bdiscord.gg/flamemc"
+  - "Mude sua experi\xEAncia de jogo usando o &b/prefs&e. Ajuste tudo do seu jeito!"
+  - Adquira &6Ranks&e e mais em nossa loja! Acesse &bloja.flamemc.com.br
+hg:
+  holograms: {}
+home: clan-x-clan

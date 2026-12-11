@@ -1,0 +1,66 @@
+name: Engine
+main: com.minecraft.engine.bukkit.Engine
+version: 0.3.0
+permissions:
+  flame.engine.tps:
+    default: op
+  flame.rank.admin:
+    description: Rank admin
+    default: false
+  flame.rank.modplus:
+    description: Rank modplus
+    default: false
+  flame.rank.mod:
+    description: Rank mod
+    default: false
+  flame.rank.trial:
+    description: Rank trial
+    default: false
+  flame.rank.helper:
+    description: Rank helper
+    default: false
+  flame.rank.creatorplus:
+    description: Rank creatorplus
+    default: false
+  flame.rank.creator:
+    description: Rank creator
+    default: false
+  flame.rank.studio:
+    description: Rank studio
+    default: false
+  flame.rank.beta:
+    description: Rank beta
+    default: false
+  flame.rank.natal:
+    description: Rank natal
+    default: false
+  flame.rank.halloween:
+    description: Rank halloween
+    default: false
+  flame.rank.ferias-verde:
+    description: Rank ferias-verde
+    default: false
+  flame.rank.flame:
+    description: Rank flame
+    default: false
+  flame.rank.membro:
+    description: Rank membro
+    default: true
+  flame.account.view.others:
+    description: Permite consultar a conta de outro jogador
+    default: op
+author: nyko
+
+commands:
+  acc:
+    description: Ver e administrar informações da conta
+    aliases: [account]
+  tag:
+    description: Ver suas tags decorativas
+  stats:
+    description: Abrir estatísticas
+    aliases: [statistics]
+  ping:
+    description: Exibir sua latência
+  tps:
+    description: Exibir TPS do backend

@@ -1,0 +1,16 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "no"]
+    ports: ["127.0.0.1:6379:6379"]
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: flame
+      POSTGRES_USER: flame
+      POSTGRES_PASSWORD: ${FLAME_DB_PASSWORD:?Set FLAME_DB_PASSWORD}
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - flame-postgres:/var/lib/postgresql/data
+volumes:
+  flame-postgres:

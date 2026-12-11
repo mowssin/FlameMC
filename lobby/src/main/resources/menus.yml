@@ -1,0 +1,793 @@
+{
+  "hotbar": {
+    "0": {
+      "material": "COMPASS",
+      "damage": 0,
+      "amount": 1,
+      "name": "&aSelecionar jogo",
+      "lore": [
+        "&7&7Abra o menu de jogos!"
+      ],
+      "hideFlags": 0
+    },
+    "1": {
+      "material": "SKULL_ITEM",
+      "damage": 3,
+      "amount": 1,
+      "name": "&aPerfil",
+      "lore": [
+        "&7&7Veja algumas de suas",
+        "&7informações."
+      ],
+      "hideFlags": 0,
+      "owner": "self"
+    },
+    "4": {
+      "material": "CHEST",
+      "damage": 0,
+      "amount": 1,
+      "name": "&bCosméticos",
+      "lore": [
+        "&7&7Abra o menu de",
+        "&7cosméticos!"
+      ],
+      "hideFlags": 0
+    },
+    "7": {
+      "material": "INK_SACK",
+      "damage": 10,
+      "amount": 1,
+      "name": "&fPlayers: &aON",
+      "lore": [],
+      "hideFlags": 0
+    },
+    "8": {
+      "material": "NETHER_STAR",
+      "damage": 0,
+      "amount": 1,
+      "name": "&aSelecionar lobby",
+      "lore": [
+        "&7&7Escolha um outro lobby!"
+      ],
+      "hideFlags": 0
+    }
+  },
+  "menus": {
+    "profile": {
+      "title": "Meu Perfil",
+      "size": 45,
+      "items": {
+        "13": {
+          "material": "SKULL_ITEM",
+          "damage": 3,
+          "amount": 1,
+          "name": "&aSuas Informações",
+          "lore": [
+            "&7Rank: {rank}",
+            "&7Primeiro login: {first}",
+            "&7Último login: {last}"
+          ],
+          "hideFlags": 0,
+          "owner": "self"
+        },
+        "29": {
+          "material": "NAME_TAG",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aTags do Clan",
+          "lore": [],
+          "hideFlags": 0,
+          "action": "pending:clan-tags"
+        },
+        "30": {
+          "material": "PAPER",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aEstatísticas",
+          "lore": [],
+          "hideFlags": 0,
+          "action": "menu:stats"
+        },
+        "31": {
+          "material": "ITEM_FRAME",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aBiblioteca de Skins",
+          "lore": [],
+          "hideFlags": 0,
+          "action": "pending:skins"
+        },
+        "32": {
+          "material": "REDSTONE_COMPARATOR",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aPreferências",
+          "lore": [],
+          "hideFlags": 0,
+          "action": "pending:preferences"
+        },
+        "33": {
+          "material": "DOUBLE_PLANT",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aMedalhas",
+          "lore": [],
+          "hideFlags": 0,
+          "action": "pending:medals"
+        }
+      }
+    },
+    "cosmetics": {
+      "title": "Cosméticos",
+      "size": 45,
+      "items": {
+        "10": {
+          "material": "REDSTONE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&bPartículas",
+          "lore": [
+            "&7&7Partículas são efeitos",
+            "&7visuais que aparecem ao",
+            "&7seu redor no lobby!",
+            "",
+            "&bVocê possui:",
+            "&aComum&7: &f0&7/&f4",
+            "&9Raro&7: &f0&7/&f5",
+            "&5Épico&7: &f0&7/&f4",
+            "&6Lendário&7: &f0&7/&f1",
+            "",
+            "&eClique para ver."
+          ],
+          "hideFlags": 0,
+          "action": "pending:particles"
+        },
+        "12": {
+          "material": "PISTON_BASE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aEngenhocas",
+          "lore": [
+            "&7&7Divirta-se com engenhocas",
+            "&7no lobby!",
+            "",
+            "&bVocê possui:",
+            "&6Lendário&7: &f0&7/&f1",
+            "&9Raro&7: &f0&7/&f2",
+            "&aComum&7: &f0&7/&f2",
+            "&5Épico&7: &f0&7/&f1",
+            "",
+            "&eClique para ver."
+          ],
+          "hideFlags": 0,
+          "action": "pending:gadgets"
+        },
+        "14": {
+          "material": "DIAMOND_HELMET",
+          "damage": 0,
+          "amount": 1,
+          "name": "&6Chapéus",
+          "lore": [
+            "&7&7Chapéus são itens que",
+            "&7você pode usar na cabeça!",
+            "",
+            "&bVocê possui:",
+            "&aComum&7: &f0&7/&f4",
+            "&6Lendário&7: &f0&7/&f1",
+            "&5Épico&7: &f0&7/&f2",
+            "&9Raro&7: &f0&7/&f3",
+            "",
+            "&eClique para ver."
+          ],
+          "hideFlags": 0,
+          "action": "pending:hats"
+        },
+        "16": {
+          "material": "ENCHANTMENT_TABLE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&cCapas",
+          "lore": [
+            "&7&7Asas, capas e muito mais!",
+            "",
+            "&bVocê possui:",
+            "&aComum&7: &f0&7/&f3",
+            "&5Épico&7: &f0&7/&f3",
+            "&9Raro&7: &f0&7/&f2",
+            "&6Lendário&7: &f0&7/&f2",
+            "",
+            "&eClique para ver."
+          ],
+          "hideFlags": 0,
+          "action": "pending:capes"
+        },
+        "29": {
+          "material": "NAME_TAG",
+          "damage": 0,
+          "amount": 1,
+          "name": "&dTítulos",
+          "lore": [
+            "&7&7Títulos são frases que",
+            "&7aparecem acima do seu",
+            "&7nome no lobby.",
+            "",
+            "&bVocê possui: &a0&7/&f67",
+            "",
+            "&eClique para ver."
+          ],
+          "hideFlags": 0,
+          "action": "pending:titles"
+        },
+        "33": {
+          "material": "BONE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&5Mascotes",
+          "lore": [
+            "&7&7Que tal um companheiro",
+            "&7para te acompanhar no",
+            "&7lobby?",
+            "",
+            "&bVocê possui:",
+            "&5Épico&7: &f0&7/&f3",
+            "&9Raro&7: &f0&7/&f5",
+            "&aComum&7: &f0&7/&f5",
+            "&6Lendário&7: &f0&7/&f2",
+            "",
+            "&eClique para ver."
+          ],
+          "hideFlags": 0,
+          "action": "pending:pets"
+        },
+        "40": {
+          "material": "CHEST",
+          "damage": 0,
+          "amount": 1,
+          "name": "&bSeus Cosméticos",
+          "lore": [],
+          "hideFlags": 0,
+          "action": "pending:owned"
+        }
+      }
+    },
+    "lobbies": {
+      "title": "Selecionar lobby",
+      "size": 36,
+      "items": {
+        "11": {
+          "material": "STAINED_GLASS_PANE",
+          "damage": 5,
+          "amount": 1,
+          "name": "&aFlame Lobby #1",
+          "lore": [
+            "&7Players: {count}/{capacity}",
+            "&eClique para conectar!"
+          ],
+          "hideFlags": 0,
+          "action": "lobby:1"
+        },
+        "12": {
+          "material": "STAINED_GLASS_PANE",
+          "damage": 7,
+          "amount": 1,
+          "name": "&aFlame Lobby #2",
+          "lore": [
+            "&7Players: {count}/{capacity}",
+            "&eClique para conectar!"
+          ],
+          "hideFlags": 0,
+          "action": "lobby:2"
+        }
+      }
+    },
+    "games": {
+      "title": "Selecionar jogo",
+      "size": 27,
+      "items": {
+        "10": {
+          "material": "MUSHROOM_SOUP",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aHardcore Games",
+          "lore": [
+            "&7{count} jogando agora!"
+          ],
+          "hideFlags": 63,
+          "action": "game:hg"
+        },
+        "11": {
+          "material": "DIAMOND_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aDuels",
+          "lore": [
+            "&7{count} jogando agora!"
+          ],
+          "hideFlags": 63,
+          "action": "game:duels"
+        },
+        "12": {
+          "material": "IRON_CHESTPLATE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aPvP",
+          "lore": [
+            "&7{count} jogando agora!"
+          ],
+          "hideFlags": 63,
+          "action": "game:pvp"
+        },
+        "13": {
+          "material": "ANVIL",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aAcademy",
+          "lore": [
+            "&7{count} jogando agora!"
+          ],
+          "hideFlags": 63,
+          "action": "game:academy"
+        },
+        "14": {
+          "material": "IRON_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aClan x Clan",
+          "lore": [
+            "&7{count} jogando agora!"
+          ],
+          "hideFlags": 63,
+          "action": "game:clan"
+        }
+      }
+    },
+    "stats": {
+      "title": "Estatísticas",
+      "size": 27,
+      "items": {
+        "11": {
+          "material": "ANVIL",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aAcademy",
+          "lore": [
+            " &7Rank: &e{stat:academy/all:rank}",
+            "",
+            "&eClique para ver mais!"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:stats-academy"
+        },
+        "12": {
+          "material": "IRON_CHESTPLATE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aPvP",
+          "lore": [
+            "&8Arena:",
+            " &7Kills: &e{stat:pvp/arena:kills}",
+            " &7Mortes: &e{stat:pvp/arena:deaths}",
+            " &7Killstreak atual: &e{stat:pvp/arena:streak}",
+            " &7Maior Killstreak: &e{stat:pvp/arena:best_streak}",
+            "",
+            "&8Fps:",
+            " &7Kills: &e{stat:pvp/fps:kills}",
+            " &7Mortes: &e{stat:pvp/fps:deaths}",
+            " &7Killstreak atual: &e{stat:pvp/fps:streak}",
+            " &7Maior Killstreak: &e{stat:pvp/fps:best_streak}",
+            "",
+            " &7Rank atual: &e{stat:pvp/all:rank}",
+            ""
+          ],
+          "hideFlags": 0,
+          "glowing": false
+        },
+        "14": {
+          "material": "MUSHROOM_SOUP",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aHardcoreGames",
+          "lore": [
+            "&8HG:",
+            " &7Vitórias: &e{stat:hg/all:wins}",
+            " &7Kills: &e{stat:hg/all:kills}",
+            " &7Mortes: &e{stat:hg/all:deaths}",
+            "",
+            "&eClique para ver mais!"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:stats-hg"
+        },
+        "15": {
+          "material": "DIAMOND_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aDuels",
+          "lore": [
+            "&eClique para ver mais!"
+          ],
+          "hideFlags": 63,
+          "glowing": false,
+          "action": "menu:stats-duels"
+        },
+        "22": {
+          "material": "ARROW",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aVoltar",
+          "lore": [
+            "&7Para Meu Perfil"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:profile"
+        }
+      }
+    },
+    "stats-academy-arenas": {
+      "title": "Estatísticas do Academy Arenas",
+      "size": 27,
+      "items": {
+        "12": {
+          "material": "ANVIL",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aArena Anchor",
+          "lore": [
+            " &7Kills: &e{stat:academy/anchor:kills}",
+            " &7Deaths: &e{stat:academy/anchor:deaths}",
+            " &7KDR: &e{stat:academy/anchor:kdr}",
+            " &7Killstreak Atual: &e0",
+            " &7Maior Killstreak: &e{stat:academy/anchor:best_streak}",
+            " &7Rank: &e{stat:academy/anchor:rank}",
+            ""
+          ],
+          "hideFlags": 0,
+          "glowing": false
+        },
+        "14": {
+          "material": "NETHER_STAR",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aArena Ninja",
+          "lore": [
+            " &7Kills: &e{stat:academy/ninja:kills}",
+            " &7Deaths: &e{stat:academy/ninja:deaths}",
+            " &7KDR: &e{stat:academy/ninja:kdr}",
+            " &7Killstreak Atual: &e0",
+            " &7Maior Killstreak: &e{stat:academy/ninja:best_streak}",
+            " &7Rank: &e{stat:academy/ninja:rank}",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": true
+        },
+        "22": {
+          "material": "ARROW",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aVoltar",
+          "lore": [
+            "&7Para Estatísticas do Academy"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:stats-academy"
+        }
+      }
+    },
+    "stats-academy": {
+      "title": "Estatísticas do Academy",
+      "size": 27,
+      "items": {
+        "11": {
+          "material": "GRASS",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aArena Build",
+          "lore": [
+            " &7Kills: &e{stat:academy/build:kills}",
+            " &7Deaths: &e{stat:academy/build:deaths}",
+            " &7KDR: &e{stat:academy/build:kdr}",
+            "",
+            "&eClique para ver mais!"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "pending:academy-build-details"
+        },
+        "12": {
+          "material": "STAINED_CLAY",
+          "damage": 9,
+          "amount": 1,
+          "name": "&aArenas",
+          "lore": [
+            " &7Kills: &e{stat:academy/arenas:kills}",
+            " &7Deaths: &e{stat:academy/arenas:deaths}",
+            " &7KDR: &e{stat:academy/arenas:kdr}",
+            "",
+            "&eClique para ver mais!"
+          ],
+          "hideFlags": 63,
+          "glowing": false,
+          "action": "menu:stats-academy-arenas"
+        },
+        "13": {
+          "material": "WEB",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aSimulator",
+          "lore": [
+            " &7Vitórias: &e{stat:academy/simulator:wins}",
+            " &7Derrotas: &e{stat:academy/simulator:losses}",
+            " &7Sequência atual: &e{stat:academy/simulator:streak}",
+            " &7Melhor sequência de vitórias: &e{stat:academy/simulator:best_streak}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:academy/simulator:winrate}%"
+          ],
+          "hideFlags": 0,
+          "glowing": false
+        },
+        "14": {
+          "material": "DRAGON_EGG",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aDigger",
+          "lore": [
+            " &7Kills: &e{stat:academy/digger:kills}",
+            " &7Deaths: &e{stat:academy/digger:deaths}",
+            " &7KDR: &e{stat:academy/digger:kdr}",
+            " &7Killstreak Atual: &e0",
+            " &7Maior Killstreak: &e{stat:academy/digger:best_streak}",
+            " &7Rank: &e{stat:academy/digger:rank}",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "15": {
+          "material": "OBSIDIAN",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aFast Trap",
+          "lore": [
+            " &7Kills: &e{stat:academy/fast-trap:kills}",
+            " &7Deaths: &e{stat:academy/fast-trap:deaths}",
+            " &7KDR: &e{stat:academy/fast-trap:kdr}",
+            " &7Killstreak Atual: &e0",
+            " &7Maior Killstreak: &e{stat:academy/fast-trap:best_streak}",
+            " &7Rank: &e{stat:academy/fast-trap:rank}",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "22": {
+          "material": "ARROW",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aVoltar",
+          "lore": [
+            "&7Para Estatísticas"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:stats"
+        }
+      }
+    },
+    "stats-duels": {
+      "title": "Estatísticas do Duels",
+      "size": 27,
+      "items": {
+        "10": {
+          "material": "DIAMOND_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aSword",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/sword:wins}",
+            " &7Derrotas: &e{stat:duels/sword:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/sword:best_streak}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/sword:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "11": {
+          "material": "IRON_FENCE",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aGladiator",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/gladiator:wins}",
+            " &7Derrotas: &e{stat:duels/gladiator:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/gladiator:best_streak}",
+            " &7Rank: &e{stat:duels/gladiator:rank}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/gladiator:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "12": {
+          "material": "MUSHROOM_SOUP",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aSopa",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/sopa:wins}",
+            " &7Derrotas: &e{stat:duels/sopa:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/sopa:best_streak}",
+            " &7Rank: &e{stat:duels/sopa:rank}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/sopa:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "13": {
+          "material": "DIAMOND_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aBoxing",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/boxing:wins}",
+            " &7Derrotas: &e{stat:duels/boxing:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/boxing:best_streak}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/boxing:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "14": {
+          "material": "ENDER_PEARL",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aPearl Fight",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/pearl-fight:wins}",
+            " &7Derrotas: &e{stat:duels/pearl-fight:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/pearl-fight:best_streak}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/pearl-fight:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "15": {
+          "material": "SLIME_BALL",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aSumo",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/sumo:wins}",
+            " &7Derrotas: &e{stat:duels/sumo:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/sumo:best_streak}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/sumo:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "16": {
+          "material": "EYE_OF_ENDER",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aCristal",
+          "lore": [
+            " &7Vitórias: &e{stat:duels/cristal:wins}",
+            " &7Derrotas: &e{stat:duels/cristal:losses}",
+            " &7Melhor sequência de vitórias: &e{stat:duels/cristal:best_streak}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:duels/cristal:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "22": {
+          "material": "ARROW",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aVoltar",
+          "lore": [
+            "&7Para Estatísticas"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:stats"
+        }
+      }
+    },
+    "stats-hg": {
+      "title": "Estatísticas do HardcoreGames",
+      "size": 27,
+      "items": {
+        "11": {
+          "material": "MUSHROOM_SOUP",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aHG Mix",
+          "lore": [
+            " &7Vitórias: &e{stat:hg/mix:wins}",
+            " &7Kills: &e{stat:hg/mix:kills}",
+            " &7Mortes: &e{stat:hg/mix:deaths}",
+            " &7Rank atual: &e{stat:hg/mix:rank}",
+            ""
+          ],
+          "hideFlags": 0,
+          "glowing": false
+        },
+        "12": {
+          "material": "DIAMOND_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aFlameLeague",
+          "lore": [
+            " &7Vitórias: &e{stat:hg/league:wins}",
+            " &7Kills: &e{stat:hg/league:kills}",
+            " &7Mortes: &e{stat:hg/league:deaths}",
+            " &7Rank atual: &e{stat:hg/league:rank}",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "14": {
+          "material": "IRON_SWORD",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aClan x Clan",
+          "lore": [
+            " &7Vitórias: &e{stat:hg/cxc:wins}",
+            " &7Kills: &e{stat:hg/cxc:kills}",
+            " &7Mortes: &e{stat:hg/cxc:deaths}",
+            " &7Rank atual: &e{stat:hg/cxc:rank}",
+            "",
+            " &7Porcentagem de vitórias: &a{stat:hg/cxc:winrate}%",
+            ""
+          ],
+          "hideFlags": 63,
+          "glowing": false
+        },
+        "15": {
+          "material": "NETHER_STAR",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aEventos",
+          "lore": [
+            " &7Vitórias: &e{stat:hg/events:wins}",
+            " &7Kills: &e{stat:hg/events:kills}",
+            " &7Mortes: &e{stat:hg/events:deaths}",
+            ""
+          ],
+          "hideFlags": 0,
+          "glowing": true
+        },
+        "22": {
+          "material": "ARROW",
+          "damage": 0,
+          "amount": 1,
+          "name": "&aVoltar",
+          "lore": [
+            "&7Para Estatísticas"
+          ],
+          "hideFlags": 0,
+          "glowing": false,
+          "action": "menu:stats"
+        }
+      }
+    }
+  }
+}

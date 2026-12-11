@@ -1,0 +1,39 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
+run/
+
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.jar
+plugins/
+world*/
+secrets/
+
+# Local server runtime data must never be committed. Keep deployment templates in /deploy.
+/servers/
+
+# Local helper scripts (build, start, commit and checks) must stay untracked.
+/scripts/
+
+# Common credentials and runtime data, even if stored outside /servers.
+.flame_commit_*
+**/forwarding.secret
+**/secret.key
+**/ops.json
+**/usercache.json
+**/banned-ips.json
+**/banned-players.json
+**/playerdata/
+**/stats/
+**/logs/
+**/crash-reports/
+**/session.lock

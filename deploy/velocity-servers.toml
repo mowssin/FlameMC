@@ -1,0 +1,8 @@
+online-mode = true
+force-key-authentication = true
+player-info-forwarding-mode = "legacy"
+ping-passthrough = "DISABLED"
+[servers]
+try = []
+[advanced]
+bungee-plugin-message-channel = true

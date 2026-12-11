@@ -1,0 +1,3 @@
+Copie `engine.yml` para `plugins/Engine/config.yml` e `lobby.yml` para `plugins/Lobby/config.yml` na instância correspondente. Ajuste credenciais e endereços. Use o arquivo `.example` como referência, não sobrescreva as demais propriedades. Os seis processos não vêm com mapas ou servidores binários. Cada instância precisa de um `server-id` único; o Velocity descobre os backends pelo Redis, sem entradas estáticas — aplique `velocity-servers.toml` ao seu `velocity.toml`.
+
+Infraestrutura local opcional: exporte `FLAME_DB_PASSWORD` e rode `docker compose -f deploy/compose.yml up -d` a partir da raiz. Redis de desenvolvimento está restrito ao loopback; em produção configure autenticação e rede privada.

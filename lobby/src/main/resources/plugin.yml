@@ -1,0 +1,34 @@
+name: Lobby
+main: com.minecraft.lobby.Lobby
+version: 0.3.0
+depend:
+- Engine
+commands:
+  lobby:
+    description: Abrir seletor de lobbies
+    aliases:
+    - hub
+  hg:
+    description: Conectar ao lobby Hardcore Games
+  spawn:
+    description: Voltar ao spawn atual
+  games:
+    description: Abrir seletor de jogos
+  perfil:
+    description: Abrir perfil
+  cosmeticos:
+    description: Abrir cosméticos
+  home:
+    description: Conectar ao lobby de um modo
+  sethome:
+    description: Definir spawn do lobby atual
+  hgholo:
+    description: Configurar hologramas do HG
+  hgstats:
+    description: Registrar estatísticas de teste do HG
+permissions:
+  flame.home.admin:
+    default: op
+  flame.hg.admin:
+    default: op
+author: nyko

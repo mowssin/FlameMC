@@ -1,0 +1,14 @@
+server-id: lobby-main
+redis:
+  host: 127.0.0.1
+  port: 6379
+  password: ""
+  prefix: flamemc
+# Set FLAME_REDIS_PASSWORD and FLAME_DB_PASSWORD via environment in production.
+database:
+  type: sqlite
+  url: ""
+  user: ""
+  password: ""
+statistics:
+  timezone: America/Sao_Paulo
