@@ -39,11 +39,12 @@ public final class LobbyListener implements Listener {
         if(RankHierarchy.isAtLeast(initial,RankType.VIP)){broadcastRankedJoin(player,initial);return;}
         lobby.engine().statistics().findAccount(player.getUniqueId()).whenComplete((account,error)->{
             if(error!=null)return;
-            Bukkit.getScheduler().runTask(lobby,()->{
-                if(!player.isOnline())return;
-                Rank rank=lobby.engine().ranks().get(player);
-                if(RankHierarchy.isAtLeast(rank,RankType.VIP))broadcastRankedJoin(player,rank);
-            });
+            try{Bukkit.getScheduler().runTask(lobby,()->{
+                    if(!player.isOnline())return;
+                    Rank rank=lobby.engine().ranks().get(player);
+                    if(RankHierarchy.isAtLeast(rank,RankType.VIP))broadcastRankedJoin(player,rank);
+                });
+            }catch(org.bukkit.plugin.IllegalPluginAccessException ignored){}
         });
     }
     private void broadcastRankedJoin(Player player,Rank rank){

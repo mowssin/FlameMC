@@ -20,15 +20,17 @@ public final class LegacyPackets {
         Class<?> titlePacket=type("PacketPlayOutTitle");
         Class<? extends Enum> actionType=(Class<? extends Enum>)Class.forName(titlePacket.getName()+"$EnumTitleAction");
         Object titleAction=Enum.valueOf(actionType,"TITLE"),subtitleAction=Enum.valueOf(actionType,"SUBTITLE"),timesAction=Enum.valueOf(actionType,"TIMES");
-        Constructor<?> withComponent=null,withTimes=null;
+        Constructor<?> withComponent=null,withTimes=null,timingOnly=null;
         for(Constructor<?> constructor:titlePacket.getDeclaredConstructors()){
             Class<?>[] types=constructor.getParameterTypes();
             if(types.length==2&&types[0]==actionType&&component.isAssignableFrom(types[1]))withComponent=constructor;
             if(types.length==5&&types[0]==actionType&&component.isAssignableFrom(types[1])&&types[2]==int.class&&types[3]==int.class&&types[4]==int.class)withTimes=constructor;
+            if(types.length==3&&types[0]==int.class&&types[1]==int.class&&types[2]==int.class)timingOnly=constructor;
         }
-        if(withComponent==null||withTimes==null)throw new NoSuchMethodException("Unsupported legacy title packet constructors");
-        withComponent.setAccessible(true);withTimes.setAccessible(true);
-        send(p,withTimes.newInstance(timesAction,null,10,60,20));
+        if(withComponent==null||(withTimes==null&&timingOnly==null))throw new NoSuchMethodException("Unsupported legacy title packet constructors");
+        withComponent.setAccessible(true);
+        if(withTimes!=null){withTimes.setAccessible(true);send(p,withTimes.newInstance(timesAction,null,10,60,20));}
+        else{timingOnly.setAccessible(true);send(p,timingOnly.newInstance(10,60,20));}
         send(p,withComponent.newInstance(titleAction,text.newInstance(titleText)));
         send(p,withComponent.newInstance(subtitleAction,text.newInstance(subtitleText)));
     }

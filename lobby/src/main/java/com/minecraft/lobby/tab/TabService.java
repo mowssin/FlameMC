@@ -11,7 +11,7 @@ public final class TabService {
     public TabService(Lobby lobby){this.lobby=lobby;}
     public void update(Player viewer){if(!sent.contains(viewer.getUniqueId())&&lobby.packets()!=null){try{lobby.packets().tab(viewer,MenuService.color(lobby.getConfig().getString("tab.header","\n&6&lFLAME\n")),MenuService.color("\n"+String.join("\n",lobby.getConfig().getStringList("tab.footer"))));sent.add(viewer.getUniqueId());}catch(ReflectiveOperationException e){if(!warned){warned=true;lobby.getLogger().warning("TAB packet unavailable: "+e);}}}
         Scoreboard board=viewer.getScoreboard();Set<String> present=new HashSet<>();for(Player p:Bukkit.getOnlinePlayers()){present.add(p.getName());int weight=lobby.engine().ranks().get(p).weight();String name=String.format(Locale.ROOT,"tab%03d",100-weight);Team t=board.getTeam(name);if(t==null)t=board.registerNewTeam(name);if(!t.hasEntry(p.getName()))t.addEntry(p.getName());
-            // Tags are opt-in and require an explicit permission; never inferred from ranks.
+            // Rank-linked tags follow the functional rank; additional cosmetic tags need permission.
             com.minecraft.api.rank.Rank rank=lobby.engine().ranks().get(p);
             String selected=lobby.getConfig().getString("tab.selected-tags."+p.getUniqueId());
             Tag tag=Tag.byId(selected==null?rank.id():selected).orElse(Tag.MEMBRO);

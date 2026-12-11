@@ -48,7 +48,7 @@ permissions:
     default: true
   flame.account.view.others:
     description: Permite consultar a conta de outro jogador
-    default: op
+    default: false
 author: nyko
 
 commands:
